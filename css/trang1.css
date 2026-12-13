@@ -21,6 +21,11 @@ a{
     color: var(--text-color);
 }
 
+th, td {
+        font-size: 12px;
+        padding: 6px 4px;
+}
+
 #main{
     background-color: var(--background-color);
     width: 100vw;
